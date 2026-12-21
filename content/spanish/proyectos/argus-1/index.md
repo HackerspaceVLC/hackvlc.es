@@ -67,5 +67,6 @@ Danielyss, Ignacio, José, Lua, Enrique y Eugeni.
 - **Web con demos interactivas y gemelo 3D:** [argus1.earth](https://argus1.earth)
 - **Presentación:** [slides.argus1.earth](https://slides.argus1.earth)
 - **Código fuente:** [gitlab.com/hackerspacevlc1/space-apps-2026](https://gitlab.com/hackerspacevlc1/space-apps-2026)
+- **Crónica personal de un miembro del equipo:** [ARGUS-1 en ignacio.tech](https://ignacio.tech/es/blog/argus-1-nasa-space-apps/)
 
 *Proyecto independiente del equipo, sin afiliación ni respaldo de la NASA.*

@@ -67,5 +67,6 @@ Danielyss, Ignacio, José, Lua, Enrique and Eugeni.
 - **Website with interactive demos and a 3D twin:** [argus1.earth](https://argus1.earth)
 - **Pitch deck:** [slides.argus1.earth](https://slides.argus1.earth)
 - **Source code:** [gitlab.com/hackerspacevlc1/space-apps-2026](https://gitlab.com/hackerspacevlc1/space-apps-2026)
+- **A team member's own write-up:** [ARGUS-1 on ignacio.tech](https://ignacio.tech/blog/argus-1-nasa-space-apps/)
 
 *An independent team project, not affiliated with or endorsed by NASA.*

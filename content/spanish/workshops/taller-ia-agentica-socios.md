@@ -32,6 +32,10 @@ Si el taller abierto se te quedó corto, esta es la continuación: pasamos de la
 - Participación en proyectos de grupo.
 - Talleres solo para socios, más prácticos y en grupo pequeño (p. ej. IA agéntica).
 
+## Antes de la primera sesión
+
+Trabajamos con agentes en nuestros propios portátiles desde el primer minuto. La [guía de preparación](https://ignacio.tech/es/blog/agentic-ai-course-setup/) explica qué traer instalado: git, uv, opencode y el repo de prácticas.
+
 ## Cómo apuntarte
 
 La inscripción se anunciará en el [Meetup de Hackerspace Valencia](https://www.meetup.com/es-ES/hackerspace-valencia/) cuando confirmemos las fechas. Si aún no eres socio, puedes [hacerte socio aquí](/pages/alta/).

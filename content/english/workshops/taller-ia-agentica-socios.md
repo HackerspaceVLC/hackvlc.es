@@ -32,6 +32,10 @@ If the open workshop left you wanting more, this is the follow-up: we move from 
 - Take part in group projects.
 - Members-only workshops, more hands-on and in small groups (e.g. agentic AI).
 
+## Before the first session
+
+We work with agents on our own laptops from minute one. The [setup guide](https://ignacio.tech/blog/agentic-ai-course-setup/) explains what to bring installed: git, uv, opencode and the practice repo.
+
 ## How to sign up
 
 Sign-up will be announced on the [Hackerspace Valencia Meetup](https://www.meetup.com/es-ES/hackerspace-valencia/) once we confirm the dates. If you are not a member yet, you can [become one here](/en/pages/alta/).
