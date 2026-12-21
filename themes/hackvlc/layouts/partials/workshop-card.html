@@ -23,7 +23,7 @@
     </div>
   </div>
   <div class="workshop-content">
-    <h3 class="workshop-title">{{ .Title }}</h3>
+    <h3 class="workshop-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
 
     <div class="workshop-details">
       {{ if eq $kind "members" }}
