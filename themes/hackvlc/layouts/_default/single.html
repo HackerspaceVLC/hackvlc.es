@@ -1,4 +1,5 @@
 {{ define "main" }}
+{{ if eq .Section "workshops" }}{{ warnf "DBG page=%s date=%v pub=%v lastmod=%v tbc=%v" .File.Path .Date .PublishDate .Lastmod .Params.dateTBC }}{{ end }}
 <div class="container py-5">
   {{ if eq .Type "projects" }}
   {{ partial "project-card.html" . }}
