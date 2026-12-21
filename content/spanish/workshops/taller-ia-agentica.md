@@ -12,7 +12,7 @@ tags: ["IA"]
 
 Si alguna vez le has pedido a ChatGPT una función y luego la has copiado a mano en tu proyecto, este taller va del paso siguiente: un agente que abre tus ficheros, cambia el código, lanza los tests y, si fallan, vuelve a intentarlo sin que tengas que intervenir. El chat te responde; el agente hace.
 
-Lo da Ignacio LD, que trabaja así a diario, y lo que enseña es su flujo real: las herramientas que usa, cómo reparte el trabajo entre varios agentes y los errores que ya ha cometido para que no los repitas. Lo hemos preparado pensando en la hackathon, donde en un fin de semana saber paralelizar bien te deja hacer el trabajo de tres personas, pero sirve para cualquiera que programe o quiera empezar.
+Lo da [Ignacio LD](https://ignacio.tech), que trabaja así a diario, y lo que enseña es su flujo real: las herramientas que usa, cómo reparte el trabajo entre varios agentes y los errores que ya ha cometido para que no los repitas. Lo hemos preparado pensando en la hackathon, donde en un fin de semana saber paralelizar bien te deja hacer el trabajo de tres personas, pero sirve para cualquiera que programe o quiera empezar.
 
 ## Para quién
 

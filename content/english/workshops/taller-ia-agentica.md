@@ -12,7 +12,7 @@ tags: ["AI"]
 
 If you have ever asked ChatGPT for a function and then pasted it into your project by hand, this workshop is about the next step: an agent that opens your files, changes the code, runs the tests and, if they fail, tries again without you stepping in. A chatbot answers you; an agent does the work.
 
-It is run by Ignacio LD, who works this way every day, and what you see is the real workflow: the tools, how the work gets split across several agents, and the mistakes already made so you don't have to repeat them. We put it together with the hackathon in mind, where knowing how to parallelise well over a weekend lets you do the work of three people, but it is useful for anyone who codes or wants to start.
+It is run by [Ignacio LD](https://ignacio.tech), who works this way every day, and what you see is the real workflow: the tools, how the work gets split across several agents, and the mistakes already made so you don't have to repeat them. We put it together with the hackathon in mind, where knowing how to parallelise well over a weekend lets you do the work of three people, but it is useful for anyone who codes or wants to start.
 
 ## Who it is for
 
