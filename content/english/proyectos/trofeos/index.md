@@ -12,6 +12,7 @@ difficulty: "beginner"
 tech_stack: ["3D Printer", "CAD Software", "Design", "Finishing"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

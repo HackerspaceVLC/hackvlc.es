@@ -12,6 +12,7 @@ difficulty: "intermedio"
 tech_stack: ["Iluminación LED", "Electrónica", "Carpintería", "Diseño"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

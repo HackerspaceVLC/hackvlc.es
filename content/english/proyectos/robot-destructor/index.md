@@ -12,6 +12,7 @@ difficulty: "advanced"
 tech_stack: ["Metal Frame", "DC Motors", "Weapon Systems", "RC Control"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

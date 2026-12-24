@@ -12,6 +12,7 @@ difficulty: "intermediate"
 tech_stack: ["LED Strips", "Microcontroller", "Game Logic", "Button Controls"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

@@ -12,6 +12,7 @@ difficulty: "intermedio"
 tech_stack: ["Tiras LED", "Microcontrolador", "Lógica de Juego", "Controles de Botón"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

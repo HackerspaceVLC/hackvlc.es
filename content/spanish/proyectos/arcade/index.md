@@ -12,6 +12,7 @@ difficulty: "intermedio"
 tech_stack: ["Raspberry Pi 3B+", "RetroPie", "Controles Personalizados"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

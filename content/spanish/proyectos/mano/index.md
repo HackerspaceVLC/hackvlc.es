@@ -12,6 +12,7 @@ difficulty: "principiante"
 tech_stack: ["Servos", "Arduino", "Ensamblaje Mecánico", "Diseño de Props"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

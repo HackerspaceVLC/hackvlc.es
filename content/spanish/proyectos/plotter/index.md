@@ -12,6 +12,7 @@ difficulty: "avanzado"
 tech_stack: ["Arduino", "Motores Paso a Paso", "Control CNC", "Hardware Reciclado"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

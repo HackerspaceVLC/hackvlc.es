@@ -12,6 +12,7 @@ difficulty: "intermediate"
 tech_stack: ["Ferris Sweep 2.0", "QMK Firmware", "Soldering", "Switch Modding"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

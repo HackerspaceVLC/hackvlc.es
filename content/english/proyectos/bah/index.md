@@ -12,6 +12,7 @@ difficulty: "beginner"
 tech_stack: ["Arduino", "LED Display", "Sensors"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

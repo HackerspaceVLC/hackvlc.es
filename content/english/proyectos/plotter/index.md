@@ -12,6 +12,7 @@ difficulty: "advanced"
 tech_stack: ["Arduino", "Stepper Motors", "CNC Control", "Recycled Hardware"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress
