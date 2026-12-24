@@ -12,6 +12,7 @@ difficulty: "advanced"
 tech_stack: ["Electromagnets", "Hall Effect Sensors", "Microcontroller", "PID Control"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

@@ -12,6 +12,7 @@ difficulty: "intermediate"
 tech_stack: ["Arduino", "LEDs", "Buttons", "Game Logic"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

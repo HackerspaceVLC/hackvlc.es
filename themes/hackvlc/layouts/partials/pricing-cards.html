@@ -1,0 +1,42 @@
+{{- /* Membership fees. (dict "perks" true) adds the perks and the join button. */ -}}
+<div class="row justify-content-center g-4">
+  <div class="col-lg-5 col-md-6">
+    <div class="pricing-card has-animation">
+      <h3>{{ i18n "reducedFee" }}</h3>
+      <p class="text-muted">{{ i18n "reducedFeeExplanation" }}</p>
+      <div class="pricing-value">
+        <span>10€</span>
+        <span>/ {{ i18n "month" }}</span>
+      </div>
+      {{ if .perks }}
+      <ul>
+        {{ range slice "Access" "Vote" "Telegram" "Projects" "Workshops" }}
+        <li>{{ i18n (printf "memberPerk%s" .) }}</li>
+        {{ end }}
+      </ul>
+      <a href="{{ "pages/alta/" | relLangURL }}" class="btn btn-outline">{{ i18n "joinNow" }}</a>
+      {{ end }}
+    </div>
+  </div>
+  <div class="col-lg-5 col-md-6">
+    <div class="pricing-card featured has-animation">
+      <h3>{{ i18n "generalFee" }}</h3>
+      <p class="text-muted">{{ i18n "generalFeeExplanation" }}</p>
+      <div class="pricing-value">
+        <span>25€</span>
+        <span>/ {{ i18n "month" }}</span>
+      </div>
+      {{ if .perks }}
+      <ul>
+        {{ range slice "Access" "Vote" "Telegram" "Projects" "Workshops" }}
+        <li>{{ i18n (printf "memberPerk%s" .) }}</li>
+        {{ end }}
+      </ul>
+      <a href="{{ "pages/alta/" | relLangURL }}" class="btn btn-primary">{{ i18n "joinNow" }}</a>
+      {{ end }}
+    </div>
+  </div>
+</div>
+<p class="text-center text-muted members-joining-note mt-4">
+  {{ i18n "joiningFee" }}: {{ i18n "joiningFeeNote" }}
+</p>

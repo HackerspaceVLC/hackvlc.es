@@ -27,7 +27,7 @@
                   />
     {{ end }}
   </url>
-  {{ range .Data.Pages }}
+  {{ range where .Data.Pages "Params.noindex" "ne" true }}
     <url>
       <loc>{{ .Permalink }}</loc>
       {{ if not .Lastmod.IsZero }}

@@ -12,6 +12,7 @@ difficulty: "avanzado"
 tech_stack: ["Electrónica de Válvulas", "Circuitos Analógicos", "Restauración de Audio", "Componentes Vintage"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

@@ -12,6 +12,7 @@ difficulty: "advanced"
 tech_stack: ["Tube Electronics", "Analog Circuits", "Audio Restoration", "Vintage Components"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

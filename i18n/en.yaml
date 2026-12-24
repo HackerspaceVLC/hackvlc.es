@@ -27,8 +27,6 @@ heroEyebrow:
   other: "Makerspace · Valencia"
 heroLead:
   other: "A community-run, open workshop to build, learn and share technology. Electronics, robotics, 3D printing and free software, right in Benimaclet."
-aboutButton:
-  other: "About us"
 projectsButton:
   other: "View projects"
 heroStat1Num:
@@ -113,6 +111,9 @@ openDoors:
   other: "Open doors"
 openDoorsDesc:
   other: "Every other Tuesday, 6:30 to 8:30 PM."
+# Shown until opendoors.js fills in the date; similar length, so the text does not jump
+nextSessionFallback:
+  other: "the next alternate Tuesday"
 getDirections:
   other: "Get directions"
 
@@ -238,3 +239,13 @@ dayMonthLayout:
   other: "January 2"
 draft:
   other: "Draft"
+
+# 404
+notFoundTitle:
+  other: "Page not found"
+notFoundText:
+  other: "This link leads nowhere. The page may have moved, or it may no longer exist."
+backHome:
+  other: "Back to the home page"
+tableOfContents:
+  other: "Contents"

@@ -12,6 +12,7 @@ difficulty: "principiante"
 tech_stack: ["Impresora 3D", "Software CAD", "Diseño", "Acabado"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

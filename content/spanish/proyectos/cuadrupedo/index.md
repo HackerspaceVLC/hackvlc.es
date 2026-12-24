@@ -12,6 +12,7 @@ difficulty: "avanzado"
 tech_stack: ["Arduino", "Motores Servo", "Control IR", "Cinemática Robótica"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

@@ -1,0 +1,2 @@
+{{- /* Call-to-action button: {{< boton href="/form.pdf" >}}Text{{< /boton >}} */ -}}
+<p><a class="btn btn-primary" href="{{ .Get "href" | relURL }}">{{ .Inner }}</a></p>

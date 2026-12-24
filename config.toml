@@ -1,6 +1,7 @@
 ################################# Default configuration ###################
 baseURL = "https://hackvlc.es/"
 title = "Hackerspace Valencia"
+enableRobotsTXT = true
 theme = "hackvlc"  # Changed from meghna-hugo to our new hackvlc theme
 # post pagination
 pagination.pagerSize = "6"
@@ -48,11 +49,7 @@ term = ["HTML"]
 
  # js plugins
  [[params.plugins.js]]
- link = "https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js"
- [[params.plugins.js]]
  link = "https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
- [[params.plugins.js]]
- link = "https://cdn.jsdelivr.net/npm/lozad@1.16.0/dist/lozad.min.js"
 
 # Favicon
 
@@ -173,7 +170,6 @@ description = "Makerspace en Valencia: comunidad, tecnología y cultura maker en
 google_analytics_id = "" # Your ID
 # post share
 post_share = true
-copyright = "© {year} [Hackerspace Valencia](https://hackvlc.es) · Todo lo que hacemos es AGPL-3.0 · Hecho con ❤️ en Valencia"
 
 # Theme-specific parameters
 primaryColor = "#9BC53D"  # Verde del logo
@@ -182,10 +178,8 @@ accentColor = "#FFA630"   # Naranja del logo
 
 # Hero section
 heroImage = "/images/local-4.webp"
-primaryButtonText = "Sobre Nosotros"
-primaryButtonURL = "#about"
-secondaryButtonText = "Ver Proyectos"
-secondaryButtonURL = "#portfolio"
+primaryButtonURL = "/#contact"
+secondaryButtonURL = "/proyectos/"
 
 # Map coordinates
 mapLatitude = "39.488339464485364"
@@ -194,6 +188,14 @@ mapPlaceName = "Asociación Hackerspace Valencia"
 
 # Custom CSS files
 customCSS = ["css/custom.css"]
+
+# Also expose static/images to Hugo Pipes, so templates can resize those images.
+[[module.mounts]]
+source = "assets"
+target = "assets"
+[[module.mounts]]
+source = "static/images"
+target = "assets/images"
 
 [taxonomies]
 category = "categories"
@@ -227,10 +229,7 @@ weight = 1
 description = "Comunidad maker y espacio de aprendizaje tecnológico en Valencia"
 email = "hackerspacevlc@gmail.com"
 location = "C/ Francisco Martínez, 19 Bajo 46020 Valencia"
-primaryButtonText = "Sobre Nosotros"
-primaryButtonURL = "/#about"
-secondaryButtonText = "Ver Proyectos"
-secondaryButtonURL = "/proyectos/"
+copyright = "© {year} [Hackerspace Valencia](https://hackvlc.es) · Contenido [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es) · Código [AGPL-3.0](https://github.com/HackerspaceVLC/hackvlc-website/blob/main/LICENSE) · Hecho con ❤️ en Valencia"
 see_all_projects_link = "proyectos/"
 [Languages.es.sitemap]
 priority = 0.9
@@ -245,10 +244,7 @@ weight = 2
 description = "Maker community and tech learning space in Valencia"
 email = "hackerspacevlc@gmail.com"
 location = "C/ Francisco Martínez, 19 Bajo 46020 Valencia"
-primaryButtonText = "About Us"
-primaryButtonURL = "/#about"
-secondaryButtonText = "View Projects"
-secondaryButtonURL = "/proyectos/"
+copyright = "© {year} [Hackerspace Valencia](https://hackvlc.es) · Content [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · Code [AGPL-3.0](https://github.com/HackerspaceVLC/hackvlc-website/blob/main/LICENSE) · Made with ❤️ in Valencia"
 see_all_projects_link = "proyectos/"
 [Languages.en.sitemap]
 priority = 0.8

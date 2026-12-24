@@ -12,6 +12,7 @@ difficulty: "intermedio"
 tech_stack: ["Ferris Sweep 2.0", "Firmware QMK", "Soldadura", "Modificación de Switches"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

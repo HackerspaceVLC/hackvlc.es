@@ -9,8 +9,8 @@
         <h1>{{ .Site.Title }}</h1>
         <p class="lead">{{ i18n "heroLead" }}</p>
         <div class="hero-buttons">
-          <a href="{{ .Site.Params.primaryButtonURL | default "/#about" | relLangURL }}" class="btn btn-primary">
-            {{ i18n "aboutButton" }}
+          <a href="{{ .Site.Params.primaryButtonURL | default "/#contact" | relLangURL }}" class="btn btn-primary">
+            {{ i18n "contactTitle" }}<span data-opendoors="cta"></span>
           </a>
           <a href="{{ .Site.Params.secondaryButtonURL | default "/proyectos/" | relLangURL }}" class="btn btn-outline">
             {{ i18n "projectsButton" }}
@@ -36,7 +36,7 @@
       </div>
       <div class="hero-media has-animation">
         {{ if .Site.Params.heroImage }}
-        <img src="{{ .Site.Params.heroImage | relURL }}" alt="{{ .Site.Title }}">
+        <img src="{{ partial "img-url.html" (dict "path" .Site.Params.heroImage "width" 1120) }}" fetchpriority="high" alt="{{ .Site.Title }}">
         {{ end }}
       </div>
     </div>
@@ -118,10 +118,10 @@
       <div class="col-lg-4 col-md-6">
         <a href="{{ .Permalink }}" class="project-card has-animation">
           {{ if .Params.image }}
-          <img src="{{ .Params.image | relURL }}" alt="{{ .Title }}">
+          <img src="{{ partial "img-url.html" (dict "path" .Params.image "width" 800) }}" loading="lazy" alt="{{ .Title }}">
           {{ else if .Resources.GetMatch "*.{jpg,jpeg,png,gif,webp}" }}
           {{ $image := .Resources.GetMatch "*.{jpg,jpeg,png,gif,webp}" }}
-          <img src="{{ $image.RelPermalink }}" alt="{{ .Title }}">
+          <img src="{{ partial "img-url.html" (dict "res" $image "width" 800) }}" loading="lazy" alt="{{ .Title }}">
           {{ end }}
           <div class="project-card-body">
             <h3>{{ .Title }}</h3>
@@ -156,7 +156,7 @@
         <a href="{{ .Permalink }}" class="project-card has-animation border-warning">
           <span class="help-tag">{{ i18n "helpTag" }}</span>
           {{ if .Params.image }}
-          <img src="{{ .Params.image | relURL }}" alt="{{ .Title }}">
+          <img src="{{ partial "img-url.html" (dict "path" .Params.image "width" 800) }}" loading="lazy" alt="{{ .Title }}">
           {{ end }}
           <div class="project-card-body">
             <h3>{{ .Title }}</h3>
@@ -184,28 +184,7 @@
     </div>
     <div class="blog-grid">
       {{ range first 3 $blogPosts.ByDate.Reverse }}
-      <a href="{{ .Permalink }}" class="blog-card has-animation">
-        {{ $img := .Resources.GetMatch "*.{jpg,jpeg,png,gif,webp,svg}" }}
-        {{ if .Params.image }}
-        <div class="blog-card-media" style="background-image:url('{{ .Params.image | relURL }}')"></div>
-        {{ else if $img }}
-        <div class="blog-card-media" style="background-image:url('{{ $img.RelPermalink }}')"></div>
-        {{ else }}
-        <div class="blog-card-media blog-card-media--ph">
-          <i class="fa-solid fa-microchip"></i>
-        </div>
-        {{ end }}
-        <div class="blog-card-body">
-          <div class="blog-card-meta">
-            <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_medium" }}</time>
-            <span>·</span>
-            <span>{{ i18n "readingTime" (dict "Count" .ReadingTime) }}</span>
-          </div>
-          <h3 class="blog-card-title">{{ .Title }}</h3>
-          <p class="blog-card-excerpt">{{ .Description | default (.Summary | truncate 130) }}</p>
-          <span class="blog-card-cta">{{ i18n "readMore" }} →</span>
-        </div>
-      </a>
+      {{ partial "blog-card.html" (dict "page" . "heading" "h3") }}
       {{ end }}
     </div>
     <div class="text-center mt-5">
@@ -224,47 +203,7 @@
       <h2>{{ i18n "whyBecomeMember" }}</h2>
       <p>{{ i18n "joinMakerCommunity" }}</p>
     </div>
-    <div class="row justify-content-center g-4">
-      <div class="col-lg-5 col-md-6">
-        <div class="pricing-card has-animation">
-          <h3>{{ i18n "reducedFee" }}</h3>
-          <p class="text-muted">{{ i18n "reducedFeeExplanation" }}</p>
-          <div class="pricing-value">
-            <span>10€</span>
-            <span>/ {{ i18n "month" }}</span>
-          </div>
-          <ul>
-            <li>{{ i18n "memberPerkAccess" }}</li>
-            <li>{{ i18n "memberPerkVote" }}</li>
-            <li>{{ i18n "memberPerkTelegram" }}</li>
-            <li>{{ i18n "memberPerkProjects" }}</li>
-            <li>{{ i18n "memberPerkWorkshops" }}</li>
-          </ul>
-          <a href="{{ "pages/alta" | relLangURL }}" class="btn btn-outline">{{ i18n "joinNow" }}</a>
-        </div>
-      </div>
-      <div class="col-lg-5 col-md-6">
-        <div class="pricing-card featured has-animation">
-          <h3>{{ i18n "generalFee" }}</h3>
-          <p class="text-muted">{{ i18n "generalFeeExplanation" }}</p>
-          <div class="pricing-value">
-            <span>25€</span>
-            <span>/ {{ i18n "month" }}</span>
-          </div>
-          <ul>
-            <li>{{ i18n "memberPerkAccess" }}</li>
-            <li>{{ i18n "memberPerkVote" }}</li>
-            <li>{{ i18n "memberPerkTelegram" }}</li>
-            <li>{{ i18n "memberPerkProjects" }}</li>
-            <li>{{ i18n "memberPerkWorkshops" }}</li>
-          </ul>
-          <a href="{{ "pages/alta" | relLangURL }}" class="btn btn-primary">{{ i18n "joinNow" }}</a>
-        </div>
-      </div>
-    </div>
-    <p class="text-center text-muted members-joining-note mt-4">
-      {{ i18n "joiningFee" }}: {{ i18n "joiningFeeNote" }}
-    </p>
+    {{ partial "pricing-cards.html" (dict "perks" true) }}
   </div>
 </section>
 
@@ -285,14 +224,14 @@
               <div class="col-md-6 mb-4 mb-md-0">
                 <div class="contact-info">
                   <i class="fa-solid fa-location-dot mb-3 fs-3 text-primary"></i>
-                  <h5>{{ i18n "location" }}</h5>
+                  <h3 class="h5">{{ i18n "location" }}</h3>
                   <p>{{ $.Site.Params.location | safeHTML }}</p>
                 </div>
               </div>
               <div class="col-md-6">
                 <div class="contact-info">
                   <i class="fa-solid fa-clock mb-3 fs-3 text-primary"></i>
-                  <h5>{{ i18n "openDoors" }}</h5>
+                  <h3 class="h5">{{ i18n "openDoors" }}</h3>
                   <p class="mb-2"><span class="od-badge d-none" data-opendoors="badge"></span></p>
                   <p data-opendoors="every">{{ i18n "openDoorsDesc" }}</p>
                 </div>

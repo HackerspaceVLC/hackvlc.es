@@ -58,7 +58,7 @@
         <li>
           <a class="workshop-row" href="{{ .RelPermalink }}">
             {{ $img := .Params.image | default .Params.thumbnail | default "images/workshop/local-1.webp" }}
-            <img class="workshop-row-thumb" src="{{ $img | absURL }}" alt="" loading="lazy">
+            <img class="workshop-row-thumb" src="{{ partial "img-url.html" (dict "path" $img "width" 200) }}" alt="" loading="lazy">
             <span class="workshop-row-body">
               <span class="workshop-row-title">{{ .Title }}</span>
               <span class="workshop-row-meta">

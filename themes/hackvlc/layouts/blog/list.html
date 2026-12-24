@@ -12,31 +12,7 @@
         {{- /* Drafts are only built with --buildDrafts (dev), where they are flagged. */ -}}
         {{ $posts := .Pages }}
         {{ range $posts.ByDate.Reverse }}
-        <a href="{{ .Permalink }}" class="blog-card has-animation">
-          {{ $cardImg := "" }}
-          {{ $p := . }}
-          {{ with .Params.cover }}{{ $cardImg = $p.Resources.GetMatch . }}{{ else }}{{ $cardImg = $p.Resources.GetMatch "*.{jpg,jpeg,png,gif,webp,svg}" }}{{ end }}
-          {{ if .Params.image }}
-          <div class="blog-card-media" style="background-image:url('{{ .Params.image | relURL }}')"></div>
-          {{ else if $cardImg }}
-          <div class="blog-card-media" style="background-image:url('{{ $cardImg.RelPermalink }}')"></div>
-          {{ else }}
-          <div class="blog-card-media blog-card-media--ph">
-            <i class="fa-solid fa-microchip"></i>
-          </div>
-          {{ end }}
-          <div class="blog-card-body">
-            <div class="blog-card-meta">
-              {{ if .Draft }}<span class="blog-draft-badge">{{ i18n "draft" }}</span>{{ end }}
-              <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_medium" }}</time>
-              <span>·</span>
-              <span>{{ i18n "readingTime" (dict "Count" .ReadingTime) }}</span>
-            </div>
-            <h2 class="blog-card-title">{{ .Title }}</h2>
-            <p class="blog-card-excerpt">{{ .Description | default (.Summary | truncate 130) }}</p>
-            <span class="blog-card-cta">{{ i18n "readMore" }} →</span>
-          </div>
-        </a>
+        {{ partial "blog-card.html" (dict "page" . "heading" "h2") }}
         {{ end }}
       </div>
 

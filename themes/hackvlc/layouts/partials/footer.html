@@ -46,7 +46,7 @@
       </div>
 
       <div class="col-md-3 col-6 mb-4 mb-md-0">
-        <h5 class="footer-title">{{ i18n "footerExplore" }}</h5>
+        <h2 class="footer-title">{{ i18n "footerExplore" }}</h2>
         <ul class="footer-links">
           {{ range first 4 .Site.Menus.main }}
           <li><a href="{{ .URL | relLangURL }}" class="footer-link">{{ .Name }}</a></li>
@@ -55,7 +55,7 @@
       </div>
 
       <div class="col-md-4 col-lg-3">
-        <h5 class="footer-title">{{ i18n "footerContact" }}</h5>
+        <h2 class="footer-title">{{ i18n "footerContact" }}</h2>
         <ul class="footer-links">
           {{ with .Site.Params.location }}
           <li>
@@ -78,8 +78,8 @@
     </div>
 
     <div class="footer-bottom">
-      <div class="copyright text-center mt-5 pt-4 border-top border-secondary-subtle opacity-75">
-        <p>{{ replace .Site.Copyright "{year}" now.Year | markdownify }}</p>
+      <div class="copyright text-center mt-5 pt-4 border-top border-secondary-subtle">
+        <p>{{ replace .Site.Params.copyright "{year}" now.Year | markdownify }}</p>
       </div>
     </div>
   </div>

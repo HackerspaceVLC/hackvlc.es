@@ -27,8 +27,6 @@ heroEyebrow:
   other: "Makerspace · Valencia"
 heroLead:
   other: "Un taller comunitario y abierto donde construir, aprender y compartir tecnología. Electrónica, robótica, impresión 3D y software libre, en pleno Benimaclet."
-aboutButton:
-  other: "Sobre nosotros"
 projectsButton:
   other: "Ver proyectos"
 heroStat1Num:
@@ -113,6 +111,9 @@ openDoors:
   other: "Puertas abiertas"
 openDoorsDesc:
   other: "Martes alternos, de 18:30 a 20:30h."
+# Shown until opendoors.js fills in the date; similar length, so the text does not jump
+nextSessionFallback:
+  other: "siguiente martes alterno"
 getDirections:
   other: "Cómo llegar"
 
@@ -238,3 +239,13 @@ dayMonthLayout:
   other: "2 de January"
 draft:
   other: "Borrador"
+
+# 404
+notFoundTitle:
+  other: "Página no encontrada"
+notFoundText:
+  other: "Este enlace no lleva a ninguna parte. Puede que la página haya cambiado de sitio o que ya no exista."
+backHome:
+  other: "Volver al inicio"
+tableOfContents:
+  other: "Índice"

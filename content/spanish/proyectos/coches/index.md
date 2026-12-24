@@ -12,6 +12,7 @@ difficulty: "intermedio"
 tech_stack: ["Arduino", "Sensores IR", "Motores DC", "Control PID"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

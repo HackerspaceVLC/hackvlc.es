@@ -12,6 +12,7 @@ difficulty: "intermedio"
 tech_stack: ["JavaScript", "Desarrollo Web", "Base de Datos", "UI/UX"]
 repo_url: "https://hackapet.com"
 demo_url: "https://hackapet.com"
+noindex: true
 ---
 
 # Documentation in Progress
@@ -26,5 +27,5 @@ The documentation will include:
 - Results and learnings
 
 {{< gallery
-"images/brazo.webp"
+"images/hackapet.webp"
 >}}

@@ -12,6 +12,7 @@ difficulty: "intermedio"
 tech_stack: ["Lector RFID", "Raspberry Pi", "Control de Acceso", "Base de Datos"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

@@ -12,6 +12,7 @@ difficulty: "advanced"
 tech_stack: ["IoT Sensors", "Data Analytics", "Web Development", "Mobile App"]
 repo_url: ""
 demo_url: "https://www.youtube.com/watch?v=LFetz2uDrJY"
+noindex: true
 ---
 
 # Documentation in Progress

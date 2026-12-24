@@ -12,6 +12,7 @@ difficulty: "avanzado"
 tech_stack: ["Electroimanes", "Sensores Efecto Hall", "Microcontrolador", "Control PID"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

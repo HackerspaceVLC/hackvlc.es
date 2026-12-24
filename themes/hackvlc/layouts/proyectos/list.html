@@ -63,10 +63,10 @@
              data-title="{{ .Title }}"
              data-summary="{{ .Summary }}">
           {{ if .Params.image }}
-          <img src="{{ .Params.image | relURL }}" alt="{{ .Title }}" class="card-img-top">
+          <img src="{{ partial "img-url.html" (dict "path" .Params.image "width" 800) }}" loading="lazy" alt="{{ .Title }}" class="card-img-top">
           {{ else if .Resources.GetMatch "*.{jpg,jpeg,png,gif,webp}" }}
           {{ $image := .Resources.GetMatch "*.{jpg,jpeg,png,gif,webp}" }}
-          <img src="{{ $image.RelPermalink }}" alt="{{ .Title }}" class="card-img-top">
+          <img src="{{ partial "img-url.html" (dict "res" $image "width" 800) }}" loading="lazy" alt="{{ .Title }}" class="card-img-top">
           {{ end }}
           <div class="project-card-body">
             <div class="project-badges">

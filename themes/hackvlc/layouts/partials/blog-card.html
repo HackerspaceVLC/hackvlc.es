@@ -1,0 +1,31 @@
+{{- /* Blog card. Expects (dict "page" $page "heading" "h2"|"h3"). */ -}}
+{{ $heading := .heading }}
+{{ with .page }}
+<a href="{{ .Permalink }}" class="blog-card has-animation">
+  {{ $img := .Resources.GetMatch (.Params.cover | default "*.{jpg,jpeg,png,gif,webp,svg}") }}
+  {{ $url := "" }}
+  {{ if .Params.image }}
+  {{ $url = partial "img-url.html" (dict "path" .Params.image "width" 800) }}
+  {{ else if $img }}
+  {{ $url = partial "img-url.html" (dict "res" $img "width" 800) }}
+  {{ end }}
+  {{ if $url }}
+  <div class="blog-card-media" style="background-image:url('{{ $url }}')"></div>
+  {{ else }}
+  <div class="blog-card-media blog-card-media--ph">
+    <i class="fa-solid fa-microchip"></i>
+  </div>
+  {{ end }}
+  <div class="blog-card-body">
+    <div class="blog-card-meta">
+      {{ if .Draft }}<span class="blog-draft-badge">{{ i18n "draft" }}</span>{{ end }}
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_medium" }}</time>
+      <span>·</span>
+      <span>{{ i18n "readingTime" (dict "Count" .ReadingTime) }}</span>
+    </div>
+    {{ printf "<%s class=\"blog-card-title\">" $heading | safeHTML }}{{ .Title }}{{ printf "</%s>" $heading | safeHTML }}
+    <p class="blog-card-excerpt">{{ .Description | default (.Summary | truncate 130) }}</p>
+    <span class="blog-card-cta">{{ i18n "readMore" }} →</span>
+  </div>
+</a>
+{{ end }}

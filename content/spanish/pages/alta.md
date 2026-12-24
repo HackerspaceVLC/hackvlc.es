@@ -1,57 +1,37 @@
 ---
-title: "Cómo hacerse socio"
-date: 2024-03-11T11:00:00+01:00
+title: "Hazte soci@ del Hackerspace Valencia"
 image_webp: images/workshop/local-3.webp
 image: /images/workshop/local-3.webp
-author: Hackerspace
-description : "TBD"
+description: "Cómo hacerte soci@ del Hackerspace Valencia: cuotas desde 10 € al mes, qué incluye y los pasos para darte de alta en nuestro makerspace de Benimaclet."
 ---
 
-[Link al formulario](/FormularioAltaHackerspace_V3.0.pdf)
+El hackerspace lo sostienen sus soci@s: con la cuota pagamos el local, las herramientas y el material que usamos entre todos. Si no nos conoces, ven antes a unas puertas abiertas, sin compromiso. La próxima sesión es el {{< opendoors-date >}}, de 18:30 a 20:30h.
 
-# Únete al Hackerspace Valencia
+{{< boton href="/FormularioAltaHackerspace_V3.0.pdf" >}}Descargar el formulario (PDF){{< /boton >}}
 
-¡Hola, entusiasta de la tecnología y la innovación! Si estás buscando un espacio donde poder compartir tus ideas, proyectos y aprender de otros apasionados por la tecnología, el Hackerspace Valencia es el lugar ideal para ti. Aquí, te explicaremos cómo puedes formar parte de nuestra comunidad.
+## Cuotas
 
-## ¿Qué es Hackerspace Valencia?
+{{< cuotas >}}
 
-Hackerspace Valencia es una comunidad abierta y colaborativa, donde personas interesadas en la tecnología, ciencia, artes digitales y proyectos DIY (hazlo tú mismo) se reúnen para compartir conocimientos, recursos y trabajar juntos en proyectos innovadores.
+La cuota reducida se acredita con un documento oficial (informe de situación actual del trabajador, tarjeta de desempleo, etc.) que se renueva cada seis meses. Los pagos van por domiciliación bancaria, en los primeros días de cada mes.
 
-## Cómo apuntarte
+## Cómo darte de alta
 
-Unirte a nosotros es sencillo. Solo necesitas seguir estos pasos:
+{{< pasos >}}
+Descarga e imprime el formulario :: [Formulario de alta en PDF](/FormularioAltaHackerspace_V3.0.pdf), una sola hoja A4.
+Rellénalo a mano y fírmalo :: Lleva dos firmas: la tuya como soci@ y la de la domiciliación bancaria. Ten a mano el DNI o NIE y el IBAN.
+Háznoslo llegar :: En persona, en unas puertas abiertas, o escaneado a [hackerspacevlc@gmail.com](mailto:hackerspacevlc@gmail.com).
+Espera la confirmación :: El alta es válida cuando la aprueba la junta directiva.
+{{< /pasos >}}
 
-### 1. Descarga y rellena el formulario
+## Qué incluye
 
-[Link al formulario](/FormularioAltaHackerspace_V3.0.pdf)
+- Usar el local, las herramientas, la instrumentación y el material, respetando el orden y la limpieza.
+- Pedir tu propia llave a partir del tercer mes, con el visto bueno de la junta directiva.
+- Talleres, cursos y actividades gratis y con preferencia de plaza.
+- Voz y voto en las asambleas.
+- El Telegram de soci@s, donde se organiza casi todo.
 
-Primero, necesitarás descargar y completar nuestro formulario de inscripción. Puedes encontrar el PDF adjunto a este post. Asegúrate de rellenar todos los campos requeridos con tu información personal y tus intereses; el formulario incluye también tu usuario de Telegram y los datos de la cuenta para la domiciliación de las cuotas.
+## ¿Dudas?
 
-### 2. Envía tu formulario
-
-Una vez que hayas completado el formulario, tienes dos opciones para enviarlo:
-
-#### Por correo electrónico
-
-Puedes escanear o tomar una foto clara de tu formulario rellenado y enviarlo a nuestro correo electrónico: [hackerspacevlc@gmail.com](mailto:hackerspacevlc@gmail.com). Nos aseguraremos de procesar tu solicitud lo antes posible.
-
-#### Presencial
-
-Si prefieres, también puedes entregar tu formulario en persona. Visítanos en C/ Francisco Martínez, 19 Bajo, 46020 Valencia (Benimaclet) durante nuestras horas de apertura (martes alternos, de 18:30 a 20:30h; la próxima sesión es el {{< opendoors-date >}}). Será un placer conocerte y resolver cualquier duda que tengas.
-
-### Cuotas de socio
-
-- **Cuota inicial (alta):** 25 €, un único pago al hacerte soci@, en ambos casos. No es una matrícula.
-- **Cuota mensual:** 25 € al mes para personas en activo laboralmente (cuota general), y 10 € al mes para estudiantes, personas desempleadas o jubiladas (cuota reducida) que lo acrediten con un documento oficial.
-
-## Estamos aquí para ayudarte
-
-Entendemos que puedas tener preguntas o necesitar asistencia durante el proceso de inscripción. No dudes en contactarnos por correo electrónico o visitarnos en persona. Estaremos encantados de ayudarte en lo que necesites y de darte la bienvenida a nuestra comunidad.
-
-## ¡Bienvenid@!
-
-Nos emociona la idea de tenerte como miembro de Hackerspace Valencia. Juntos, podemos crear un espacio increíble para aprender, compartir y crecer. ¡Esperamos verte pronto!
-
----
-
-Si tienes alguna pregunta o quieres saber más sobre nuestras actividades y eventos, síguenos en nuestras redes sociales o visita nuestro sitio web. ¡Estamos listos para darte la bienvenida al Hackerspace Valencia!
+Escríbenos a [hackerspacevlc@gmail.com](mailto:hackerspacevlc@gmail.com) o pásate por C/ Francisco Martínez, 19 Bajo, 46020 Valencia (Benimaclet), en las próximas puertas abiertas.

@@ -12,6 +12,7 @@ difficulty: "intermediate"
 tech_stack: ["Arduino", "Servos", "Sensors", "Mechanical Design"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

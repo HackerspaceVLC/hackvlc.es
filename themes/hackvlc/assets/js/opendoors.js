@@ -10,6 +10,11 @@
   // Confirmed open-doors session used as reference (Jul 7, 2026, a Tuesday)
   var ANCHOR = new Date(2026, 6, 7);
   var PERIOD_DAYS = 14; // biweekly
+  // Sessions of the cadence that are cancelled (YYYY-MM-DD, holidays and so on).
+  // The rest of the calendar does not move.
+  var CANCELLED = [
+    '2027-01-05' // Epiphany Eve
+  ];
 
   function midnight(d) {
     var x = new Date(d);
@@ -31,10 +36,12 @@
     return x;
   }
 
-  // Next open-doors date on/after `from` (inclusive: today if it is a session day)
+  // Next open-doors date on/after `from` (inclusive: today if it is a session
+  // day), skipping cancelled sessions
   function nextSession(from) {
     var k = Math.ceil((dayNumber(from) - dayNumber(ANCHOR)) / PERIOD_DAYS);
-    return addDays(ANCHOR, k * PERIOD_DAYS);
+    var next = addDays(ANCHOR, k * PERIOD_DAYS);
+    return CANCELLED.indexOf(isoDate(next)) === -1 ? next : nextSession(addDays(next, 1));
   }
 
   // The upcoming Tuesday (today if today is Tuesday)
@@ -54,10 +61,9 @@
   }
 
   function fmt(date) {
-    var s = new Intl.DateTimeFormat(locale(), {
+    return new Intl.DateTimeFormat(locale(), {
       weekday: 'long', day: 'numeric', month: 'long'
     }).format(date);
-    return s.charAt(0).toUpperCase() + s.slice(1);
   }
 
   function fmtShort(date) {
@@ -114,6 +120,11 @@
     // Fill prefix + date combos
     document.querySelectorAll('[data-opendoors="next"]').forEach(function (el) {
       el.textContent = L.nextPrefix + ' ' + fmt(next);
+    });
+
+    // Suffix of the hero button
+    document.querySelectorAll('[data-opendoors="cta"]').forEach(function (el) {
+      el.textContent = ' · ' + fmtShort(next);
     });
 
     // Status badges

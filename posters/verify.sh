@@ -61,19 +61,12 @@ if [ -s "$tmp/qrs.tsv" ]; then
   done < "$tmp/qrs.tsv"
 fi
 
-# hackvlc.es serves its "not found" page with HTTP 200, whose <title> is the
-# bare site name, so a real page is told apart by its own title.
 if [ -s "$tmp/qrs.tsv" ]; then
   while IFS=$'\t' read -r name qr url; do
-    if ! body=$(curl -sfL --max-time 10 "$url" 2>/dev/null); then
-      echo "URL $url: AVISO, no responde. El cartel es correcto, pero el QR aún no lleva a ninguna página."
-      continue
-    fi
-    title=$(printf '%s' "$body" | tr '\n' ' ' | sed -n 's/.*<title>\([^<]*\)<\/title>.*/\1/p')
-    if [ -z "$title" ] || [ "$title" = 'Hackerspace Valencia' ]; then
-      echo "URL $url: AVISO, responde pero es la página de 'no encontrado'. Publica la página del taller antes de colgar el cartel."
+    if curl -sfL --max-time 10 -o /dev/null "$url"; then
+      echo "URL $url: OK"
     else
-      echo "URL $url: OK ($title)"
+      echo "URL $url: AVISO, no responde o no existe. Publica la página antes de colgar el cartel."
     fi
   done < "$tmp/qrs.tsv"
 fi

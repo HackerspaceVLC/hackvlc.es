@@ -12,6 +12,7 @@ difficulty: "intermediate"
 tech_stack: ["Arduino UNO", "VGA", "C++", "3D Printing"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

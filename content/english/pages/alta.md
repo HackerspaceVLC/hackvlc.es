@@ -1,57 +1,37 @@
 ---
-title: "How to Become a Member at Hackerspace"
-date: 2024-03-11T11:00:00+01:00
+title: "Become a member of Hackerspace Valencia"
 image_webp: images/workshop/local-3.webp
 image: /images/workshop/local-3.webp
-author: Hackerspace
-description: "TBD"
+description: "How to join Hackerspace Valencia: fees from €10 a month, what membership includes and the steps to sign up at our makerspace in Benimaclet."
 ---
 
-[Link to the form](/FormularioAltaHackerspace_V3.0.pdf)
+The hackerspace is kept going by its members: the fees pay for the space, the tools and the materials we all share. If you don't know us yet, come to an open doors session first, no strings attached. The next one is on {{< opendoors-date >}}, 6:30 to 8:30 PM.
 
-# Join Hackerspace Valencia
+{{< boton href="/MembershipFormHackerspace_V3.0.pdf" >}}Download the form (PDF){{< /boton >}}
 
-Hello, technology and innovation enthusiast! If you're looking for a space where you can share your ideas, projects, and learn from other technology enthusiasts, Hackerspace Valencia is the ideal place for you. Here, we'll explain how you can become part of our community.
+## Fees
 
-## What is Hackerspace Valencia?
+{{< cuotas >}}
 
-Hackerspace Valencia is an open and collaborative community where people interested in technology, science, digital arts, and DIY (do it yourself) projects come together to share knowledge, resources, and work together on innovative projects.
+The reduced fee requires an official document as proof (employment status report, unemployment card, etc.), renewed every six months. Payments are made by direct debit, in the first days of each month.
 
-## How to Join
+## How to join
 
-Joining us is simple. You just need to follow these steps:
+{{< pasos >}}
+Download and print the form :: [Membership form in PDF](/MembershipFormHackerspace_V3.0.pdf), a single A4 sheet. Also available [in Spanish](/FormularioAltaHackerspace_V3.0.pdf).
+Fill it in by hand and sign it :: It takes two signatures: yours as a member and the one for the direct debit. Have your DNI or NIE and your IBAN at hand.
+Get it to us :: In person, at an open doors session, or scanned to [hackerspacevlc@gmail.com](mailto:hackerspacevlc@gmail.com).
+Wait for confirmation :: Your membership is valid once the board approves it.
+{{< /pasos >}}
 
-### 1. Download and fill out the form
+## What you get
 
-[Link to the form](/FormularioAltaHackerspace_V3.0.pdf)
+- Use of the space, tools, instruments and materials, keeping them clean and tidy.
+- Your own key on request from the third month, subject to the board's approval.
+- Free workshops, courses and activities, with priority for places.
+- A voice and a vote at the assemblies.
+- The members' Telegram, where almost everything gets organised.
 
-First, you'll need to download and complete our registration form. You can find the PDF attached to this post. Make sure to fill in all the required fields with your personal information and interests; the form also asks for your Telegram username and the bank account details for the direct debit of the fees.
+## Questions?
 
-### 2. Send your form
-
-Once you have completed the form, you have two options for sending it:
-
-#### By email
-
-You can scan or take a clear photo of your filled-out form and send it to our email: [hackerspacevlc@gmail.com](mailto:hackerspacevlc@gmail.com). We will make sure to process your application as soon as possible.
-
-#### In person
-
-If you prefer, you can also deliver your form in person. Visit us at C/ Francisco Martínez, 19 Bajo, 46020 Valencia (Benimaclet) during our opening hours (alternating Tuesdays, 6:30 to 8:30 PM; the next session is {{< opendoors-date >}}). It will be a pleasure to meet you and answer any questions you may have.
-
-## Membership Fees
-
-- **Joining fee:** €25, a one-off payment when you join, in both cases. It is not a registration or enrolment fee.
-- **Monthly fee:** €25 per month for people who are employed (general fee), and €10 per month for students, unemployed or retired people (reduced fee) who provide proof.
-
-## We're Here to Help
-
-We understand that you may have questions or need assistance during the registration process. Do not hesitate to contact us by email or visit us in person. We will be delighted to assist you with whatever you need and welcome you to our community.
-
-## Welcome!
-
-We are excited about the idea of having you as a member of Hackerspace Valencia. Together, we can create an incredible space to learn, share, and grow. We hope to see you soon!
-
----
-
-If you have any questions or want to know more about our activities and events, follow us on our social networks or visit our website. We are ready to welcome you to Hackerspace Valencia!
+Write to [hackerspacevlc@gmail.com](mailto:hackerspacevlc@gmail.com) or drop by C/ Francisco Martínez, 19 Bajo, 46020 Valencia (Benimaclet), at the next open doors session.

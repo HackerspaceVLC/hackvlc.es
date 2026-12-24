@@ -116,8 +116,7 @@ comparten `base.css` y `sheet.js`:
 3. `npm run build -- <name>`, `./verify.sh` y revisa el PDF a ojo antes de imprimir: que nada
    pase del margen de seguridad de 18 mm.
 
-`verify.sh` avisa si la página del taller aún no existe: hackvlc.es responde HTTP 200 también
-en su página de "no encontrado", así que distingue una página real por su `<title>`.
+`verify.sh` avisa si la página del taller aún no existe (hackvlc.es responde 404).
 Publica la página del taller antes de colgar el cartel.
 
 ## `formulario-alta-a4` - formulario de alta de socio/a
@@ -138,6 +137,9 @@ domiciliación SEPA.
 - El PDF que sirve la web es `static/FormularioAltaHackerspace_V3.0.pdf`: al publicar una versión
   nueva, copia `formulario-alta-a4.pdf` con ese nombre (lo enlazan `content/spanish/pages/alta.md`
   y `content/english/pages/alta.md`).
+- **Versión en inglés**: `formulario-alta-a4-en.html` + `.css`, que reutiliza el CSS del español.
+  La web la sirve como `static/MembershipFormHackerspace_V3.0.pdf`. La orden SEPA se dibuja en HTML
+  con el texto oficial en inglés del mandato SEPA Core. Si cambias una versión, cambia la otra.
 - **Rellenable**: los elementos del HTML marcados con `data-f="nombre"` (y `data-t="check"` para
   las casillas) se convierten en campos AcroForm reales sobre las líneas impresas. `build.mjs`
   mide su posición con Chromium y los crea con `pdf-lib`, así que se pueden rellenar en cualquier

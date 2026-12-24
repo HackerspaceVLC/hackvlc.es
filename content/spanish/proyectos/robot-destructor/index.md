@@ -12,6 +12,7 @@ difficulty: "avanzado"
 tech_stack: ["Estructura Metálica", "Motores DC", "Sistemas de Arma", "Control RC"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress

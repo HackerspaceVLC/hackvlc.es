@@ -12,6 +12,7 @@ difficulty: "beginner"
 tech_stack: ["Servos", "Arduino", "Mechanical Assembly"]
 repo_url: ""
 demo_url: ""
+noindex: true
 ---
 
 # Documentation in Progress
