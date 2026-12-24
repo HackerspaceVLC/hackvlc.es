@@ -1,0 +1,22 @@
+{{- /*
+  Returns the URL of an image scaled down to `width` px (WebP). SVGs, smaller
+  images and paths Hugo cannot find are returned untouched.
+    (dict "path" "/images/foo.webp" "width" 800)   image under static/images
+    (dict "res" $resource "width" 800)             page resource
+*/ -}}
+{{- $res := .res -}}
+{{- $url := "" -}}
+{{- with .path -}}
+  {{- $url = relURL . -}}
+  {{- $res = resources.Get . -}}
+{{- else -}}
+  {{- $url = $res.RelPermalink -}}
+{{- end -}}
+{{- if $res -}}
+  {{- if ne $res.MediaType.SubType "svg" -}}
+    {{- if gt $res.Width .width -}}
+      {{- $url = ($res.Resize (printf "%dx webp q82" .width)).RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $url -}}

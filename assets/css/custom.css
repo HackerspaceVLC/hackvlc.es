@@ -50,7 +50,7 @@
 .navbar .dropdown-item:hover,
 .navbar .dropdown-item.active {
   background: var(--primary-soft);
-  color: var(--primary-dark);
+  color: var(--primary-ink);
 }
 [data-theme="dark"] .navbar .dropdown-item:hover,
 [data-theme="dark"] .navbar .dropdown-item.active { color: var(--primary); }

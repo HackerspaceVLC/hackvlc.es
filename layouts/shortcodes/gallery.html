@@ -1,7 +1,7 @@
 <!-- layouts/shortcodes/gallery.html -->
 <div class="shortcode-gallery">
-    {{ range .Params }}
-    {{ $image := $.Page.Resources.GetMatch . }}
+    {{ range $i, $name := .Params }}
+    {{ $image := $.Page.Resources.GetMatch $name }}
     {{ with $image }}
     {{ $thumb := .Resize "500x" }}
     {{ $medium := .Resize "800x" }}
@@ -11,7 +11,7 @@
             <img
                     class="shortcode-gallery-img"
                     src="{{ $thumb.RelPermalink }}"
-                    alt="Gallery image"
+                    alt="{{ $.Page.Title }} ({{ add $i 1 }})"
                     loading="lazy"
             >
             <div class="shortcode-gallery-overlay">
@@ -26,7 +26,7 @@
 <!-- Add close button and navigation -->
 <div class="shortcode-lightbox" id="lightbox">
     <span class="lightbox-close">&times;</span>
-    <img class="lightbox-content" id="lightbox-img">
+    <img class="lightbox-content" id="lightbox-img" alt="{{ $.Page.Title }}">
     <a class="lightbox-prev">&#10094;</a>
     <a class="lightbox-next">&#10095;</a>
 </div>

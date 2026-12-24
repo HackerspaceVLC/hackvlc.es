@@ -1,5 +1,5 @@
 {{- $src := .Destination -}}
-{{- with .Page.Resources.Get .Destination }}{{ $src = .RelPermalink }}{{ end -}}
+{{- with .Page.Resources.Get .Destination }}{{ $src = partial "img-url.html" (dict "res" . "width" 1400) }}{{ end -}}
 {{- if .IsBlock -}}
 <figure class="prose-figure">
   <img src="{{ $src }}" alt="{{ .Text }}" loading="lazy">

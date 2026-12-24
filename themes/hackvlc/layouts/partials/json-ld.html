@@ -1,0 +1,23 @@
+{{- /* schema.org data: the association on the home page, an Event on dated workshops. */ -}}
+{{- $address := dict "@type" "PostalAddress" "streetAddress" "C/ Francisco Martínez, 19 Bajo" "postalCode" "46020" "addressLocality" "Valencia" "addressCountry" "ES" -}}
+{{- $org := dict "@type" "Organization" "@id" (printf "%s#org" ("/" | absURL)) "name" "Hackerspace Valencia" "url" ("/" | absURL) -}}
+{{- $data := false -}}
+{{- if .IsHome -}}
+  {{- $social := slice -}}
+  {{- range site.Params.social }}{{ $social = $social | append . }}{{ end -}}
+  {{- $data = merge $org (dict "logo" ("logo.png" | absURL) "description" site.Params.description "email" site.Params.email "address" $address "sameAs" $social) -}}
+{{- else if and .IsPage (eq .Section "workshops") .Params.time (not (in (slice "members" "recurring" "on-demand" "previous") .Params.workshopKind)) -}}
+  {{- $end := index (split .Params.time " - ") 1 -}}
+  {{- $data = dict "@type" "Event" "name" .Title "description" .Description "url" .Permalink
+      "startDate" (.Date.Format "2006-01-02T15:04:05-07:00")
+      "endDate" (printf "%sT%s:00%s" (.Date.Format "2006-01-02") $end (.Date.Format "-07:00"))
+      "eventStatus" "https://schema.org/EventScheduled"
+      "eventAttendanceMode" "https://schema.org/OfflineEventAttendanceMode"
+      "image" (.Params.image | absURL)
+      "location" (dict "@type" "Place" "name" "Hackerspace Valencia" "address" $address)
+      "organizer" $org -}}
+  {{- if eq .Params.price (i18n "free") }}{{ $data = merge $data (dict "isAccessibleForFree" true) }}{{ end -}}
+{{- end -}}
+{{- with $data -}}
+<script type="application/ld+json">{{ merge . (dict "@context" "https://schema.org") | jsonify | safeJS }}</script>
+{{- end -}}

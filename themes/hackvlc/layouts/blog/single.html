@@ -38,17 +38,17 @@
         {{ end }}
         {{ if $cover }}
         <figure class="blog-cover has-animation">
-          <img src="{{ $cover.RelPermalink }}" alt="{{ .Title }}">
+          <img src="{{ partial "img-url.html" (dict "res" $cover "width" 1400) }}" alt="{{ .Title }}">
         </figure>
         {{ else if .Params.image }}
         <figure class="blog-cover has-animation">
-          <img src="{{ .Params.image | relURL }}" alt="{{ .Title }}">
+          <img src="{{ partial "img-url.html" (dict "path" .Params.image "width" 1400) }}" alt="{{ .Title }}">
         </figure>
         {{ end }}
 
         {{ if gt (len .TableOfContents) 40 }}
         <details class="blog-toc" open>
-          <summary>Índice</summary>
+          <summary>{{ i18n "tableOfContents" }}</summary>
           {{ .TableOfContents }}
         </details>
         {{ end }}

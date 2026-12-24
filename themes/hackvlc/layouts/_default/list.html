@@ -11,12 +11,12 @@
         <div class="workshop-card has-animation">
           <div class="workshop-image">
             {{ if .Params.image }}
-            <img src="{{ .Params.image | absURL }}" alt="{{ .Title }}">
+            <img src="{{ partial "img-url.html" (dict "path" .Params.image "width" 800) }}" alt="{{ .Title }}">
             {{ else if .Params.thumbnail }}
-            <img src="{{ .Params.thumbnail | absURL }}" alt="{{ .Title }}">
+            <img src="{{ partial "img-url.html" (dict "path" .Params.thumbnail "width" 800) }}" alt="{{ .Title }}">
             {{ else if .Resources.GetMatch "*.{jpg,jpeg,png,gif,webp}" }}
             {{ $image := .Resources.GetMatch "*.{jpg,jpeg,png,gif,webp}" }}
-            <img src="{{ $image.Permalink }}" alt="{{ .Title }}">
+            <img src="{{ partial "img-url.html" (dict "res" $image "width" 800) }}" alt="{{ .Title }}">
             {{ else }}
             <div class="workshop-image-placeholder">
               <img src="{{ "images/workshop/local-1.webp" | absURL }}" alt="{{ .Title }}">

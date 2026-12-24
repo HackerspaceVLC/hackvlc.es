@@ -17,7 +17,7 @@
   font-size: .75rem;
   letter-spacing: .14em;
   text-transform: uppercase;
-  color: var(--primary-dark);
+  color: var(--primary-ink);
   background: var(--primary-soft);
   padding: .4rem 1rem;
   border-radius: var(--radius-pill);
@@ -91,7 +91,7 @@
 }
 .project-sheet .card-header {
   background: var(--primary-soft);
-  color: var(--primary-dark);
+  color: var(--primary-ink);
   font-family: var(--font-heading);
   font-weight: 600;
   font-size: .72rem;
