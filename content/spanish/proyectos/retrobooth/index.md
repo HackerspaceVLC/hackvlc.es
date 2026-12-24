@@ -56,7 +56,7 @@ RetroBooth moderniza la experiencia clásica del fotomatón combinando la estét
   - Responsabilidades: Ensamblaje de componentes e integración del sistema
 
 ### Equipo de Software
-- **Ignacio Delgado**
+- **Ignacio LD**
   - Rol: Líder de Desarrollo de Software
   - Web: [ignacio.tech](https://ignacio.tech)
   - Responsabilidades: Arquitectura de software y sistemas de control

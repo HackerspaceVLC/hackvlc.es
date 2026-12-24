@@ -6,7 +6,7 @@ description: "Workshop on DeepSeek R1, the open model that caught up with the co
 tags: ["AI"]
 ---
 
-On 8 February 2025 Ignacio Delgado ran a hands-on workshop at the hackerspace about DeepSeek R1, the first open language model with capabilities comparable to OpenAI's commercial models. The material is in [the workshop repo on GitHub](https://github.com/HackerspaceVLC/taller-deepseek).
+On 8 February 2025 Ignacio LD ran a hands-on workshop at the hackerspace about DeepSeek R1, the first open language model with capabilities comparable to OpenAI's commercial models. The material is in [the workshop repo on GitHub](https://github.com/HackerspaceVLC/taller-deepseek).
 
 ## Why it matters
 
@@ -33,4 +33,4 @@ What might change: more open and efficient AI, less dependence on big data centr
 
 And what was left open: how much it really cost to develop, whether undeclared hardware was used, whether trade restrictions were respected, whether an open model like this is sustainable, and what happens with privacy.
 
-More on [Ignacio Delgado's blog](https://ignacio.tech).
+More on [Ignacio LD's blog](https://ignacio.tech).

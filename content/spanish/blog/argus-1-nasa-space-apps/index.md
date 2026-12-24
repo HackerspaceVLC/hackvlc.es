@@ -61,7 +61,7 @@ El sistema tiene un modelo de lenguaje para entender órdenes de voz y narrar la
 
 ## Gracias
 
-Gracias a la organización de la NASA Space Apps Challenge en Valencia por hacerlo posible, y al equipo: Danielyss, Ignacio, José, Lua, Enrique y Eugeni.
+Gracias a la organización de la NASA Space Apps Challenge en Valencia por hacerlo posible, y al equipo: Danielyss, [Ignacio LD](https://ignacio.tech), José, Lua, Enrique y Eugeni.
 
 Todo el proyecto es abierto:
 

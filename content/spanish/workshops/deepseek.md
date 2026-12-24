@@ -6,7 +6,7 @@ description: "Taller sobre DeepSeek R1, el modelo abierto que se puso a la altur
 tags: ["IA"]
 ---
 
-El 8 de febrero de 2025 Ignacio Delgado dio en el hackerspace un taller práctico sobre DeepSeek R1, el primer modelo de lenguaje abierto con capacidades comparables a los modelos comerciales de OpenAI. El material está en [el repo del taller en GitHub](https://github.com/HackerspaceVLC/taller-deepseek).
+El 8 de febrero de 2025 Ignacio LD dio en el hackerspace un taller práctico sobre DeepSeek R1, el primer modelo de lenguaje abierto con capacidades comparables a los modelos comerciales de OpenAI. El material está en [el repo del taller en GitHub](https://github.com/HackerspaceVLC/taller-deepseek).
 
 ## Por qué importa
 
@@ -33,4 +33,4 @@ Lo que puede cambiar: IA más abierta y eficiente, menos dependencia de los gran
 
 Y lo que quedó en el aire: cuánto costó de verdad desarrollarlo, si usaron hardware no declarado, si cumplieron las restricciones comerciales, si un modelo abierto así es sostenible y qué pasa con la privacidad.
 
-Más en el [blog de Ignacio Delgado](https://ignacio.tech).
+Más en el [blog de Ignacio LD](https://ignacio.tech).

@@ -56,7 +56,7 @@ RetroBooth modernizes the classic photo booth experience by combining vintage ae
   - Responsibilities: Component assembly and system integration
 
 ### Software Team
-- **Ignacio Delgado**
+- **Ignacio LD**
   - Role: Software Development Lead
   - Website: [ignacio.tech](https://ignacio.tech)
   - Responsibilities: Software architecture and control systems

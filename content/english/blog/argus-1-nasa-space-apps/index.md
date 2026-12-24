@@ -61,7 +61,7 @@ The system has a language model to understand voice commands and narrate the mis
 
 ## Thanks
 
-Thanks to the organisers of the NASA Space Apps Challenge in Valencia for making it possible, and to the team: Danielyss, Ignacio, José, Lua, Enrique and Eugeni.
+Thanks to the organisers of the NASA Space Apps Challenge in Valencia for making it possible, and to the team: Danielyss, [Ignacio LD](https://ignacio.tech), José, Lua, Enrique and Eugeni.
 
 The whole project is open:
 
