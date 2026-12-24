@@ -2,10 +2,10 @@
 
 The source for [hackvlc.es](https://hackvlc.es/), the site of the makerspace of Valencia.
 It is built with [Hugo](https://gohugo.io/) and a custom theme, is bilingual (Spanish/English),
-deploys on Cloudflare Pages, and its content can be edited in the browser through
-[Sveltia CMS](https://sveltiacms.app/).
+and deploys on Cloudflare Pages.
 
-Everything here is open source under **AGPL-3.0**: copy it, improve it, send a patch.
+The code is open source under **AGPL-3.0** and the content is **CC BY-SA 4.0**: copy it, improve
+it, send a patch.
 
 ## Quick start
 
@@ -45,7 +45,6 @@ i18n/{es,en}.yaml      UI translation strings
 layouts/               output formats and shortcode overrides (gallery, sitemap, json)
 static/
   images/              photos, logos, og-image
-  admin/               Sveltia CMS (index.html, config.yml, vendored sveltia-cms.js)
 themes/hackvlc/        the theme: layouts, assets (CSS/JS), partials
 ```
 
@@ -53,29 +52,6 @@ Theme templates and assets live in `themes/hackvlc/`. Files at the repo root
 (`assets/`, `layouts/`, `content/`, `data/`) override or extend the theme.
 
 ## Editing content
-
-There are two ways to edit, pick whichever you prefer.
-
-### Option A: Sveltia CMS (no code)
-
-Open **`/admin/`** on the deployed site (or locally) and sign in with GitHub.
-Only repo collaborators can log in. The CMS runs in editorial workflow mode, so every edit
-opens as a pull request and nothing publishes until a maintainer reviews and merges it.
-
-Collections available, all in ES and EN:
-
-| Collection  | What it is                                            |
-| ----------- | ----------------------------------------------------- |
-| Blog        | Posts (page bundles with a co-located cover image)    |
-| Talleres    | Workshops                                             |
-| Proyectos   | Projects (status, difficulty, tech stack, gallery)    |
-| Páginas     | Standalone pages (e.g. membership signup)             |
-| Actividades | The landing "Qué hacemos / What we do" cards          |
-
-Image uploads are routed to the right folder automatically (workshop images go to
-`static/images/workshop/`, project images to `static/images/portfolio/`).
-
-### Option B: by hand
 
 **Blog post.** Create a folder with an `index.md` and its cover image:
 
@@ -101,6 +77,8 @@ Your markdown here. Extra images sit next to index.md and are embedded with
 **Project:** `content/spanish/proyectos/<slug>/index.md`, with a thumbnail at
 `static/images/portfolio/<slug>.webp` referenced as `image: /images/portfolio/<slug>.webp`.
 See `proyectos/arcade/` for the full frontmatter (status, difficulty, tech_stack, gallery).
+`noindex: true` keeps a placeholder page out of search engines and the sitemap: remove it once the
+page has real content.
 
 **Workshop:** `content/spanish/workshops/<slug>.md` with `title`, `date`, `image`, `description`.
 
@@ -128,6 +106,8 @@ The site builds on **Cloudflare Pages**, configured in the CF dashboard:
 
 Every push to `main` deploys automatically.
 
+**Cancelled open doors:** add the date to `CANCELLED` in `themes/hackvlc/assets/js/opendoors.js`.
+
 **Scheduled publishing:** give a post `draft: false` and a future `publishDate` (with time and
 offset, e.g. `2026-10-23T08:00:00+02:00`). It does not render until that moment. Cloudflare only
 builds on push, so `.github/workflows/scheduled-publish.yml` runs every morning and, if some page
@@ -137,7 +117,7 @@ post to another post that is not live yet render as plain text until the target 
 
 ## Contributing
 
-Pull requests are welcome, and that is exactly how the CMS works too.
+Pull requests are welcome.
 
 1. Fork or branch off `main`.
 2. Run `hugo server` and check your change locally.
@@ -152,4 +132,8 @@ Tuesday, or open an issue.
 
 ## License
 
-[AGPL-3.0](LICENSE). Hackerspace Valencia. Made in Valencia.
+- **Code** (templates, styles, scripts): [AGPL-3.0](LICENSE).
+- **Content** (texts and images in `content/` and `static/`): [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/),
+  unless a piece states otherwise (third-party images, for example).
+
+Hackerspace Valencia. Made in Valencia.

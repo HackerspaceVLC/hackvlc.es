@@ -8,15 +8,6 @@ By participating you agree to abide by our [Code of Conduct](CODE_OF_CONDUCT.md)
 
 ## Content contributions
 
-### Easy way: the CMS
-
-Open [`/admin/`](https://hackvlc.es/admin/) on the site and sign in with GitHub.
-Only repo collaborators can log in, and every edit opens as a **pull request**, so a
-maintainer reviews it before it goes live. See the [README](README.md#editing-content) for the
-full list of collections.
-
-### By hand
-
 Follow the patterns in the [README](README.md#editing-content). Blog posts are page bundles,
 projects live under `content/<lang>/proyectos/<slug>/`, and so on. Keep both languages in sync.
 

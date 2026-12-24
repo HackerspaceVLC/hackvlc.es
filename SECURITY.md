@@ -17,14 +17,12 @@ responsible disclosure.
 
 ## Scope
 
-This policy covers the code in this repository: Hugo templates, the theme,
-the Sveltia CMS configuration (`static/admin/`), and content processing.
+This policy covers the code in this repository: Hugo templates, the theme
+and content processing.
 
 Examples of issues we want to hear about:
 
 - Cross-site scripting (XSS) or injection through user-controlled content.
-- Ways to bypass the CMS authentication / authorization (e.g. writing to the
-  repo without being a collaborator).
 - Secrets or credentials accidentally committed to the repository.
 - Misconfigurations that expose administrative functionality.
 
