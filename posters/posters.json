@@ -28,5 +28,10 @@
     "title": "Hackerspace Valencia - formulario de alta de socio/a v3.0",
     "size": "a4",
     "embed": { "file": "sepa-v2.pdf", "x": 11, "top": 184.5, "w": 188 }
+  },
+  {
+    "name": "formulario-alta-a4-en",
+    "title": "Hackerspace Valencia - membership form v3.0",
+    "size": "a4"
   }
 ]

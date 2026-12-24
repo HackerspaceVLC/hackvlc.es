@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Membership form</title>
+<link rel="stylesheet" href="formulario-alta-a4-en.css">
+<script src="sheet.js"></script>
+</head>
+<body>
+<div class="sheet">
+  <main class="trim">
+
+    <header class="head">
+      <img class="logo" src="logo-form.svg" alt="Hackerspace Valencia">
+      <div class="head-meta">
+        <h1 class="doc-title">Membership form</h1>
+        <p class="doc-sub">Asociación Hackerspace Valencia · Benimaclet · v3.0 · 2026</p>
+        <p class="doc-note"><span class="dot"></span>Fields with an orange dot are required · sign at the end</p>
+      </div>
+    </header>
+
+    <p class="contact">
+      C/ Francisco Martínez, 19 Bajo · 46020 Valencia ·
+      hackerspacevlc@gmail.com ·
+      hackvlc.es
+    </p>
+
+    <section class="block">
+      <p class="section-label">&gt; 1 · Member details</p>
+      <div class="fields">
+        <div class="field c4"><span class="lbl">Member no. <em>(for the association to fill in)</em></span><span class="blank" data-f="socio_n"></span></div>
+        <div class="field c4 req"><span class="lbl">Date</span><span class="blank" data-f="fecha"></span></div>
+        <div class="field c4 req"><span class="lbl">Joining month</span><span class="blank" data-f="mes_alta"></span></div>
+
+        <div class="field c6 req"><span class="lbl">First name</span><span class="blank" data-f="nombre"></span></div>
+        <div class="field c6 req"><span class="lbl">Surname(s)</span><span class="blank" data-f="apellidos"></span></div>
+
+        <div class="field c8 req"><span class="lbl">Address</span><span class="blank" data-f="direccion"></span></div>
+        <div class="field c4 req"><span class="lbl">Town / city</span><span class="blank" data-f="poblacion"></span></div>
+
+        <div class="field c3 req"><span class="lbl">Postcode</span><span class="blank" data-f="cp"></span></div>
+        <div class="field c4 req"><span class="lbl">DNI / NIE</span><span class="blank" data-f="dni"></span></div>
+        <div class="field c5 req"><span class="lbl">Date of birth</span><span class="blank" data-f="fnac"></span></div>
+
+        <div class="field c4 req"><span class="lbl">Phone</span><span class="blank" data-f="telefono"></span></div>
+        <div class="field c5 req"><span class="lbl">Email</span><span class="blank" data-f="email"></span></div>
+        <div class="field c3"><span class="lbl">Telegram username <em>(the association's official communication channel)</em></span><span class="blank-wrap"><b class="at">@</b><span class="blank" data-f="telegram"></span></span></div>
+      </div>
+    </section>
+
+    <section class="block">
+      <p class="section-label req">&gt; 2 · Employment status and fee</p>
+      <div class="options">
+        <label class="option">
+          <span class="box" data-f="situacion_general" data-t="check"></span>
+          <span class="opt-text">
+            <span class="opt-title">Employed or self-employed</span>
+            <span class="opt-desc">With paid work. General fee of <strong>€25/month</strong>.</span>
+          </span>
+        </label>
+        <label class="option">
+          <span class="box" data-f="situacion_reducida" data-t="check"></span>
+          <span class="opt-text">
+            <span class="opt-title">Student, unemployed or retired</span>
+            <span class="opt-desc">Without paid work. Reduced fee of <strong>€10/month</strong>, with proof.</span>
+          </span>
+        </label>
+      </div>
+      <p class="note">
+        Entitlement to the reduced fee must be proven with an official document (INSS employment
+        status report, unemployment card, etc.) and renewed every six months.
+      </p>
+    </section>
+
+    <section class="block">
+      <p class="section-label">&gt; 3 · Fees</p>
+      <div class="fees">
+        <div class="fee">
+          <p class="fee-name">Joining fee</p>
+          <p class="fee-price"><span>€</span>25</p>
+          <p class="fee-desc">One-off payment when you join.</p>
+        </div>
+        <div class="fee">
+          <p class="fee-name">General fee</p>
+          <p class="fee-price"><span>€</span>25</p>
+          <p class="fee-desc">Per month.</p>
+        </div>
+        <div class="fee">
+          <p class="fee-name">Reduced fee</p>
+          <p class="fee-price"><span>€</span>10</p>
+          <p class="fee-desc">Per month, without paid work and with proof.</p>
+        </div>
+      </div>
+      <ul class="conditions">
+        <li>Payments are made by direct debit, in the first days of each month.</li>
+        <li>Failure to pay 3 monthly fees means losing membership and its privileges.</li>
+      </ul>
+    </section>
+
+    <section class="block">
+      <p class="section-label">&gt; 4 · As a member you are entitled to</p>
+      <ul class="perks">
+        <li>Use the space and its materials, tools and instruments, keeping them clean and tidy.</li>
+        <li>From the third month of membership, request a key for independent access to the space (subject to the approval of the board).</li>
+        <li>Take part in workshops, courses and activities for free and with priority for places.</li>
+        <li>Attend the assemblies, with a voice and a vote.</li>
+        <li>Join the members' Telegram.</li>
+        <li>New memberships are valid once approved by the board.</li>
+      </ul>
+    </section>
+
+    <section class="block legal">
+      <p class="section-label">&gt; 5 · Data protection</p>
+      <p class="gdpr">
+        <strong>Controller:</strong> Asociación Hackerspace Valencia, tax ID (CIF) G98620453, registered at
+        Avda. Valladolid 38 Bajo N (entrance at C/ Francisco Martínez 19 Bajo), 46020 Valencia.
+        <strong>Purpose:</strong> managing the association, the relationship with its members, internal
+        communication and administration (registrations, fees and payments).
+        <strong>Legal basis:</strong> your consent on joining and the legitimate interest in the running of
+        the association (art. 6.1.a and 6.1.f GDPR).
+        <strong>Retention:</strong> for as long as you are a member and, afterwards, for the periods set by law.
+        <strong>Recipients:</strong> we do not pass data on to third parties unless legally required; data is
+        shared with the bank to collect payments and with the service providers for email.
+        <strong>Rights:</strong> you may access, rectify, erase, restrict or object to the processing and request
+        portability by writing to hackerspacevlc@gmail.com, and lodge a complaint with the Spanish Data
+        Protection Agency (www.aepd.es).
+        <strong>Communications:</strong> we add you to the members' Telegram, the association's official channel;
+        if you do not wish to receive them, tell us in writing at hackerspacevlc@gmail.com.
+      </p>
+      <p class="consent">
+        The undersigned declares that they have been informed of and consent to the processing of their personal
+        data described above, and is responsible for the accuracy of the data provided and for reporting any change.
+      </p>
+      <div class="sign">
+        <div class="sign-slot"><span class="blank" data-f="firma_socio"></span><span class="lbl">Member's signature</span></div>
+      </div>
+    </section>
+
+    <!-- Same block as sepa-v2.pdf, with the official English wording of the SEPA
+         Core mandate. Filled in by hand, like the Spanish one: no data-f here. -->
+    <section class="mandate">
+      <h2>SEPA Direct Debit Mandate</h2>
+      <div class="m-part">
+        <div class="m-side"><span>Creditor</span></div>
+        <div class="m-rows m-creditor">
+          <div class="m-row"><b>Mandate reference:</b><span class="m-shade"></span></div>
+          <div class="m-row"><b>Creditor identifier:</b><span>ES17000G98620453</span></div>
+          <div class="m-row"><b>Creditor name:</b><span>ASOCIACIÓN HACKERSPACE VALENCIA</span></div>
+          <div class="m-row"><b>Creditor address:</b><span>AVD. VALLADOLID, 38 BAJO N</span></div>
+          <div class="m-row"><b>Postcode - City - Province - Country:</b><span>46020 - VALENCIA - VALENCIA - SPAIN</span></div>
+        </div>
+      </div>
+      <p class="m-text">
+        By signing this mandate form, you authorise (A) the creditor to send instructions to your bank to debit
+        your account and (B) your bank to debit your account in accordance with the instructions from the creditor.
+        As part of your rights, you are entitled to a refund from your bank under the terms and conditions of your
+        agreement with your bank. A refund must be claimed within 8 weeks starting from the date on which your
+        account was debited. Your rights are explained in a statement that you can obtain from your bank.
+      </p>
+      <div class="m-part">
+        <div class="m-side"><span>Debtor</span></div>
+        <div class="m-rows">
+          <div class="m-row"><b class="r">Debtor name:</b><span></span></div>
+          <div class="m-row"><b class="r">Debtor address:</b><span></span><b class="s r">Postcode:</b><span class="n"></span></div>
+          <div class="m-row"><b class="r">City:</b><span></span><b class="s r">Province:</b><span class="n"></span><b class="s r">Country:</b><span class="n"></span></div>
+          <div class="m-row m-iban"><b class="r">Account no. - IBAN:</b><span><span class="m-cells"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><small>Spanish IBANs have 24 characters and always start with ES</small></span></div>
+          <div class="m-sign">
+            <div>
+              <div class="m-row"><b class="r">Payment type:</b><span class="m-type">RECURRENT PAYMENT <svg viewBox="0 0 10 10"><path d="M1 1h8v8H1zM1 1l8 8M9 1L1 9"/></svg> or ONE-OFF PAYMENT <svg viewBox="0 0 10 10"><path d="M1 1h8v8H1z"/></svg></span></div>
+              <div class="m-date r"><span class="m-w3">Signed in<i></i><small>(town / city)</small></span><span>on<i></i><small>(day)</small></span><span class="m-w2">of<i></i><small>(month)</small></span><span><i></i><small>(year)</small></span></div>
+            </div>
+            <b class="m-siglbl">Debtor's signature:</b><span class="r"></span>
+          </div>
+          <p class="m-foot">All fields are mandatory. Once signed, this mandate must be sent to the creditor for safekeeping</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+</body>
+</html>
